@@ -18,7 +18,7 @@
     "test": "vitest run"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.3",
+    "@biomejs/biome": "^2.6.10",
     "@skeletonlabs/skeleton": "^5.0.6",
     "@skeletonlabs/skeleton-svelte": "^5.0.6",
     "@sveltejs/adapter-auto": "^9.0.0",
